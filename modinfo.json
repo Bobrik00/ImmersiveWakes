@@ -7,7 +7,7 @@
         "Bobrik00"
     ],
     "description": "Wakes and splashes on water. Mostly inspired by the mod Wakes by Goby56.",
-    "version": "0.9.1",
+    "version": "0.9.2",
     "side": "Client",
     "dependencies": {
         "game": "1.22.3"

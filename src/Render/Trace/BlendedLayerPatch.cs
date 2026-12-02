@@ -32,7 +32,7 @@ sealed class BlendedLayerPatch : IDisposable
     const string CaptureTypeName = "VsRtx.Capture.SceneCapture";
     const string TargetName = "AddAtlas";
     const string SetName = "BlendedLayerSubIds";
-    static readonly string[] Tested = ["0.2.3"];
+    static readonly string[] Tested = ["0.2.3", "122.4.1"];
 #if DEBUG
     // Read once at the start, so a version not checked yet can be tried and a failed patch provoked without a rebuild:
     // a comma separated list of versions in place of Tested, and a method name in place of AddAtlas.

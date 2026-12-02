@@ -38,7 +38,7 @@ Tested on 1.22.3 with:
 - Rivers 5.0.3
 - Shipwright 1.4.1. Every ship leaves a wake and throws spray, tuned to its hull.
 
-Tested on 1.22.7 with VS Path Tracing 0.2.3: wakes and spray show in the ray traced frame and stay hidden inside a sailboat's hull. With another version of VS Path Tracing they show only with ray tracing off. To keep them out of the traced frame, set `pathTracingFoam` to `off`.
+Tested on 1.22.7 with VS Path Tracing 122.4.1 and 0.2.3: wakes and spray show in the ray traced frame and stay hidden inside a sailboat's hull. With another version of VS Path Tracing they show only with ray tracing off. To keep them out of the traced frame, set `pathTracingFoam` to `off`.
 
 
 
